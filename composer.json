@@ -2,6 +2,7 @@
     "name": "wlg/blueprint-addon",
     "description": "WLG Blueprint Add-on for automating Laravel Filament and Folio/Volt setup.",
     "type": "library",
+    "license": "MIT",
     "require": {
         "php": "^8.2",
         "laravel-shift/blueprint": "^2.10",
