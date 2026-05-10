@@ -1,0 +1,25 @@
+{
+    "name": "wlg/blueprint-addon",
+    "description": "WLG Blueprint Add-on for automating Laravel Filament and Folio/Volt setup.",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "laravel-shift/blueprint": "^2.10",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/filesystem": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wlg\\Blueprint\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Wlg\\Blueprint\\WlgBlueprintServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
